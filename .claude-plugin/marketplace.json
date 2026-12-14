@@ -1,0 +1,13 @@
+{
+  "name": "bbellati-claude-demo",
+  "description": "A test marketplace for checking Git synchronization into Claude.",
+  "owner": {
+    "name": "bbellati"
+  },
+  "plugins": [
+    {
+      "name": "marketplace-smoke-test",
+      "source": "./plugins/marketplace-smoke-test"
+    }
+  ]
+}
